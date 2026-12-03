@@ -1,0 +1,154 @@
+
+/* Main application */
+.stApp {
+    background-color: #F8FAFC;
+    color: #1E293B;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #E2E8F0;
+    border-right: 1px solid #CBD5E1;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: #1E3A8A;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+[data-testid="stSidebar"] label {
+    font-weight: 500;
+    color: #334155;
+}
+
+/* Page headings */
+h1 {
+    color: #0F172A !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+}
+
+h2 {
+    color: #1E293B !important;
+    font-size: 24px !important;
+}
+
+h3 {
+    color: #334155 !important;
+    font-size: 20px !important;
+}
+
+/* Main content spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+    font-weight: 500;
+}
+
+[data-testid="stMetricValue"] {
+    color: #0F172A;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background-color: #1D4ED8;
+    color: #FFFFFF;
+}
+
+/* Text inputs */
+.stTextInput input,
+.stTextArea textarea {
+    background-color: #FFFFFF;
+    color: #1E293B;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+
+/* File uploader */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: #FFFFFF;
+    border: 2px dashed #CBD5E1;
+    border-radius: 12px;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Chart containers */
+[data-testid="stPlotlyChart"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+/* Notification boxes */
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Dividers */
+hr {
+    border-color: #E2E8F0;
+}
+/* Reduce unnecessary vertical spacing */
+[data-testid="stVerticalBlock"] {
+    gap: 0.8rem;
+}
+
+/* Compact dividers */
+hr {
+    margin-top: 1rem !important;
+    margin-bottom: 1rem !important;
+}
+.feature-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 16px;
+    min-height: 110px;
+    margin-bottom: 8px;
+}
+.feature-card h4 {
+    color: #2563EB;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.feature-card p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.6;
+}
